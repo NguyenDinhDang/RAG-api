@@ -1,0 +1,17 @@
+# LangChain Core & Integrations
+langchain-core>=1.9.5
+langchain-community>=0.4.2
+langchain-openai>=1.8.11
+langchain-text-splitters>=1.2.0
+
+# Vector Store
+faiss-cpu>=1.16.1
+
+# Document Loaders
+pypdf>=7.4.2
+# unstructured[pdf]>=0.27.39  # Tùy chọn: bật nếu cần parse nhiều định dạng ngoài PDF
+
+# LLM & Utilities
+openai>=3.74.1
+tiktoken>=0.14.0
+python-dotenv>=1.2.4
